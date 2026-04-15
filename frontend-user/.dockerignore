@@ -1,0 +1,10 @@
+.git
+.gitignore
+node_modules
+dist
+*.md
+docker-compose*.yml
+Dockerfile
+.dockerignore
+.env
+.env.*
